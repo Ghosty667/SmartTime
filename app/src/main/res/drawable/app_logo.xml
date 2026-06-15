@@ -1,0 +1,43 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+
+    <!-- Градиентный фон (синий) -->
+    <path
+        android:pathData="M50,50m-45,0a45,45 0,1 1,90 0a45,45 0,1 1,-90 0"
+        android:fillColor="#546E7A"/> <!-- Заменим на более точный оттенок синего -->
+
+    <path
+        android:pathData="M50,50m-45,0a45,45 0,1 1,90 0a45,45 0,1 1,-90 0"
+        android:fillColor="#4A90E2"/>
+
+    <!-- Белый циферблат -->
+    <path
+        android:pathData="M50,18A32,32 0,1 1,18,50A32,32 0,0 1,50,18M50,14A36,36 0,1 0,86,50A36,36 0,0 0,50,14Z"
+        android:fillColor="#FFFFFF"/>
+
+    <!-- Галочка (стрелки) -->
+    <path
+        android:pathData="M42,52l8,8l22,-22"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="6"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"/>
+
+    <!-- Цифры -->
+    <!-- 12 -->
+    <path android:fillColor="#FFFFFF" android:pathData="M48,24h1.5v5h-1.5z M50.5,24h1.5v5h-1.5z"/>
+    <!-- 3 -->
+    <path android:fillColor="#FFFFFF" android:pathData="M74,49h4v1.5h-4z"/>
+    <!-- 6 -->
+    <path android:fillColor="#FFFFFF" android:pathData="M48,74h4v1.5h-4z"/>
+    <!-- 9 -->
+    <path android:fillColor="#FFFFFF" android:pathData="M22,49h4v1.5h-4z"/>
+
+    <!-- Список задач (внизу) -->
+    <path android:fillColor="#FFFFFF" android:pathData="M43,60h2v2h-2z M47,60.5h8v1h-8z"/>
+    <path android:fillColor="#FFFFFF" android:pathData="M43,64h2v2h-2z M47,64.5h8v1h-8z"/>
+    <path android:fillColor="#FFFFFF" android:pathData="M43,68h2v2h-2z M47,68.5h8v1h-8z"/>
+</vector>
